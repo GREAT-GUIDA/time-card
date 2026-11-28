@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="120" viewBox="0 0 80 120">
+  <!-- A fan of ginkgo leaves cut from one colour of ink. Open veins show the paper. -->
+  <g fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round">
+    <path d="M-3 122C16 110 30 90 33 68M1 119Q5 102 4 94M11 112Q29 103 45 101M19 102Q23 89 19 79"/>
+  </g>
+  <defs><mask id="cuts"><rect width="80" height="120" fill="white"/><g fill="none" stroke="black" stroke-width="1.4" stroke-linecap="round">
+    <path d="M32 65Q24 57 18 48M33 63Q29 52 27 44M35 63Q40 50 44 41M37 64Q48 56 53 48M5 90L2 77M7 89L13 75M50 101Q60 98 66 94"/>
+  </g></mask></defs>
+  <g fill="white" mask="url(#cuts)">
+    <path d="M33 69Q18 65 13 51Q11 47 15 44Q17 42 20 43Q21 38 26 38Q30 36 33 40L34 48L36 39Q39 33 43 36Q47 34 50 39Q55 39 55 44Q62 45 58 51Q49 62 33 69Z"/>
+    <path d="M4 96Q-6 90 -9 76Q-8 71 -4 72Q-2 66 3 70L5 75L6 69Q10 66 13 70Q18 69 18 75Q19 82 4 96Z"/>
+    <path d="M44 102Q50 90 67 87Q71 87 69 91Q75 92 72 96L67 99L73 98Q78 99 75 103Q72 112 44 102Z"/>
+    <path d="M19 81Q11 78 12 68Q18 68 20 74Q22 77 19 81Z"/>
+  </g>
+
+</svg>

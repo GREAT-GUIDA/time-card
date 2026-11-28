@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="448" viewBox="0 0 512 448">
+  <g fill="none" stroke="#fff" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">
+    <path id="deposit" transform="translate(32 32) scale(2.3)" d="M0 -9V4 M-5 -1L0 4 5 -1 M-8 5V9H8V5"/>
+    <path id="withdraw" transform="translate(96 32) scale(2.3)" d="M0 5V-9 M-5 -4L0 -9 5 -4 M-8 5V9H8V5"/>
+    <path id="search" transform="translate(160 32) scale(2.3)" d="M4 4L9 9 M5 -2A7 7 0 1 1 -9 -2A7 7 0 1 1 5 -2Z"/>
+    <path id="extra-time" transform="translate(224 32) scale(2.3)" d="M0 -9V9 M-9 0H9"/>
+    <path id="quick-deposit" transform="translate(288 32) scale(2.3)" d="M-8 -7L-1 0 -8 7 M0 -7L7 0 0 7"/>
+    <path id="interest" transform="translate(352 32) scale(2.3)" d="M-8 8L8 -8 M-3 -5A2.6 2.6 0 1 1 -8.2 -5A2.6 2.6 0 1 1 -3 -5Z M8 5A2.6 2.6 0 1 1 2.8 5A2.6 2.6 0 1 1 8 5Z"/>
+    <path id="redraw" transform="translate(416 32) scale(2.3)" d="M-9 -3Q-6 -10 2 -8L8 -5 M8 -10V-5H3 M9 3Q6 10 -2 8L-8 5 M-8 10V5H-3"/>
+    <path id="split-withdraw" transform="translate(480 32) scale(2.3)" d="M0 9V2 M0 2L-7 -5 M-7 0V-5H-2 M0 2L7 -5 M2 -5H7V0"/>
+    <path id="neutralize" transform="translate(32 96) scale(2.3)" d="M-8 6V-6 M-12 -2L-8 -6 -4 -2 M8 -6V6 M4 2L8 6 12 2"/>
+    <path id="jackpot" transform="translate(96 96) scale(2.3)" d="M-9 -3L-5 -8H5L9 -3 0 9Z M-9 -3H9"/>
+    <path id="unease" transform="translate(160 96) scale(2.3)" d="M-8 6L-3 -6 2 4 8 -6"/>
+    <path id="fruit" transform="translate(224 96) scale(2.3)" d="M0 -4C-9 -9 -12 4 -4 8Q0 11 4 8C12 4 9 -9 0 -4Z M0 -4Q0 -9 6 -10"/>
+    <path id="copy" transform="translate(288 96) scale(2.3)" d="M-8 4V-9H3 M-3 -4H8V9H-3Z"/>
+    <path id="installment" transform="translate(352 96) scale(2.3)" d="M-9 7H-3V1H3V-6H9"/>
+    <path id="capital" transform="translate(416 96) scale(2.3)" d="M-8 -7L0 -2 8 -7 M-8 -1L0 4 8 -1 M-8 6L0 11 8 6"/>
+    <path id="devil" transform="translate(480 96) scale(2.3)" d="M-9 -8L-8 4 0 9 8 4 9 -8 3 -2H-3Z"/>
+    <path id="mortgage" transform="translate(32 160) scale(2.3)" d="M-9 -5H3L9 1 2 8 -9 -3Z M-5 -2h0.3"/>
+    <path id="ingenuity" transform="translate(96 160) scale(2.3)" d="M0 -10Q1 -2 9 0Q1 2 0 10Q-1 2 -9 0Q-1 -2 0 -10Z"/>
+    <path id="curse" transform="translate(160 160) scale(2.3)" d="M-7 -7L7 7 M7 -7L-7 7"/>
+    <path id="rebate" transform="translate(224 160) scale(2.3)" d="M-8 -5H3Q9 -5 9 1T3 7H-5 M-1 2L-6 7 -1 11"/>
+    <path id="checkout" transform="translate(288 160) scale(2.3)" d="M-9 0L-3 6 9 -7"/>
+    <path id="pocket-watch" transform="translate(352 160) scale(2.3)" d="M-3 -10H3 M0 -10V-6 M7 2A7 7 0 1 1 -7 2A7 7 0 1 1 7 2Z M0 -2V2L3 4"/>
+    <path id="adjourn" transform="translate(416 160) scale(2.3)" d="M-7 -9V9H-2 M-2 0H9 M4 -5L9 0 4 5"/>
+    <path id="accelerate" transform="translate(480 160) scale(2.3)" d="M3 -10L-8 2H-1L-3 10 8 -2H1Z"/>
+    <path id="leap" transform="translate(32 224) scale(2.3)" d="M-10 5Q-1 -12 9 -3 M4 -3H9V-8 M-9 9H-4"/>
+    <path id="handoff" transform="translate(96 224) scale(2.3)" d="M-9 4L-3 -2 M3 2L9 -4 M-4 -3L0 -7 5 -2 1 2Z"/>
+    <path id="loan" transform="translate(160 224) scale(2.3)" d="M-8 8L8 -8 M1 -8H8V-1 M-8 1V8H-1"/>
+    <path id="financing" transform="translate(224 224) scale(2.3)" d="M-7 8V-5 M-11 -1L-7 -5 -3 -1 M6 5V-8 M2 -4L6 -8 10 -4"/>
+    <path id="rewind" transform="translate(288 224) scale(2.3)" d="M-6.4 -4.8A8 8 0 1 1 -6.4 4.8 M-6.4 -9V-4.8H-2 M0 -4V0L3 2"/>
+    <path id="tony" transform="translate(352 224) scale(2.3)" d="M-8 -7H4V7H-8Z M8 -3V10H-4 M-4 0H0 M-2 -2L0 0 -2 2"/>
+    <path id="planning" transform="translate(416 224) scale(2.3)" d="M0 -9V-2 M-8 7V1H8V7 M0 1V8"/>
+    <path id="insurance" transform="translate(480 224) scale(2.3)" d="M0 -9L8 -6V0Q8 5 0 10Q-8 5 -8 0V-6Z"/>
+    <path id="fusion" transform="translate(32 288) scale(2.3)" d="M-9 -3L-4 -8 4 0 -1 5Z M-4 0L1 -5 9 3 4 8Z"/>
+    <path id="bullet-time" transform="translate(96 288) scale(2.3)" d="M-5 -4H3Q7 -4 10 0Q7 4 3 4H-5Z M-5 -4V4 M-10 -1H-8 M-11 3H-8"/>
+    <path id="love" transform="translate(160 288) scale(2.3)" d="M0 9L-7 2C-13 -5 -5 -11 0 -5C5 -11 13 -5 7 2Z"/>
+    <path id="flex-withdraw" transform="translate(224 288) scale(2.3)" d="M-8 7H-5Q2 7 2 0V-8 M-3 -3L2 -8 7 -3"/>
+    <path id="severity" transform="translate(288 288) scale(2.3)" d="M0 -10Q1 -4 6 -1Q11 5 5 9Q0 12 -5 8Q-10 3 -5 -2Q-5 2 -2 3Q2 0 0 -10Z M0 2V8"/>
+    <path id="mercy" transform="translate(352 288) scale(2.3)" d="M-9 -8L3 -6V0Q0 6 -5 5Q-9 3 -9 -1Z M-4 0L8 -2V4Q7 10 2 10Q-2 9 -3 6 M-5 -2H-3 M2 3H4"/>
+    <g id="equilibrium" transform="translate(416 288) scale(2.3)">
+      <path d="M-3 -10C-10 -10 -9 -2 0 -2C9 -2 10 -10 3 -10"/>
+      <path transform="rotate(120)" d="M-3 -10C-10 -10 -9 -2 0 -2C9 -2 10 -10 3 -10"/>
+      <path transform="rotate(240)" d="M-3 -10C-10 -10 -9 -2 0 -2C9 -2 10 -10 3 -10"/>
+      <path id="encore" transform="translate(224 416) scale(2.3)" d="M-8 -1A8 8 0 1 1 -6 6M-9 -7V0H-2M-1 -3L4 0L-1 3Z"/>
+  </g>
+    <path id="enthralled" transform="translate(480 288) scale(2.3)" d="M0 1Q4 -2 1 -5Q-4 -8 -7 -3Q-11 4 -4 8Q4 12 9 4Q11 -3 6 -8"/>
+    <path id="fervor" transform="translate(32 352) scale(2.3)" d="M-9 6L-4 -4L0 4L5 -8L9 2"/>
+    <path id="salary" transform="translate(96 352) scale(2.3)" d="M-8 1V8H8V1M0 -9V3M-4 -1L0 3L4 -1"/>
+    <path id="unsubscribe" transform="translate(160 352) scale(2.3)" d="M-8 -7H8V7H-8ZM-4 0H4"/>
+    <path id="roll-call" transform="translate(224 352) scale(2.3)" d="M-9 -4L-6 -1 -2 -7M2 -4H9M-8 5H-4M2 5H9"/>
+    <path id="death-knell" transform="translate(288 352) scale(2.3)" d="M-8 5Q-5 1 -5 -3A5 5 0 0 1 5 -3Q5 1 8 5ZM-2 8Q0 10 2 8"/>
+    <path id="stand-in" transform="translate(352 352) scale(2.3)" d="M-8 -5H2V8H-8ZM-4 -9H7V4"/>
+    <path id="envy" transform="translate(416 352) scale(2.3)" d="M-10 0Q0 -12 10 0Q0 12 -10 0ZM0 -3V3"/>
+    <path id="lightspeed" transform="translate(480 352) scale(2.3)" d="M-10 4L3 -9L0 -1H10L-4 10L0 3Z"/>
+    <path id="jump" transform="translate(32 416) scale(2.3)" d="M-10 7H-5Q-3 -10 6 -7L10 -4M10 -9V-4H5"/>
+    <path id="madness" transform="translate(96 416) scale(2.3)" d="M-8 -6L-2 -3L-5 2M8 -6L2 -3L5 2M-5 7L0 5L5 7"/>
+    <path id="ipo" transform="translate(160 416) scale(2.3)" d="M-9 7H9M-8 2L-2 -4L2 -1L9 -8M3 -8H9V-2"/>
+    <path id="encore" transform="translate(224 416) scale(2.3)" d="M-8 -1A8 8 0 1 1 -6 6M-9 -7V0H-2M-1 -3L4 0L-1 3Z"/>
+  </g>
+</svg>

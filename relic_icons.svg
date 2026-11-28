@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128">
+  <g fill="#fff" fill-rule="evenodd">
+    <path id="crown" transform="translate(48 80)" d="M-9 -6L-4 -2 0 -9 4 -2 9 -6 7 5H-7Z M-7 7H7V9H-7Z"/>
+    <path id="spark" transform="translate(16 48)" d="M1 -10L3 -3 9 0 3 2 0 10 -2 3 -9 0 -3 -2Z"/>
+    <path id="cup" transform="translate(80 16)" d="M-9 -6H-6Q-6 1 0 3Q6 1 6 -6H9Q9 3 2 6V7H6V9H-6V7H-2V6Q-9 3 -9 -6Z"/>
+    <path id="drop" transform="translate(112 16)" d="M0 -10Q2 -6 5 -2Q10 4 5 8Q0 12 -5 8Q-10 4 -5 -2Z"/>
+    <path id="sword" transform="translate(80 48)" d="M0 -10L3 -5 1 3H5V5H1V9H-1V5H-5V3H-1L-3 -5Z"/>
+    <path id="flower" transform="translate(16 80)" d="M0 -10Q3 -9 3 -4Q7 -7 9 -4Q11 0 5 2Q9 5 6 8Q3 10 0 5Q-3 10 -6 8Q-9 5 -5 2Q-11 0 -9 -4Q-7 -7 -3 -4Q-3 -9 0 -10Z M2 0A2 2 0 1 0 -2 0A2 2 0 1 0 2 0Z"/>
+    <path id="banner" transform="translate(48 16)" d="M-7 -9H-5L8 -7 4 -3 8 1 -5 0V9H-7Z"/>
+    <path id="sunrise" transform="translate(48 48)" d="M-9 4H9V7H-9Z M-5 2A5 5 0 0 1 5 2Z M-1 -9H1V-5H-1Z M-9 -4L-8 -6 -5 -4 -6 -2Z M9 -4L8 -6 5 -4 6 -2Z"/>
+    <path id="base" transform="translate(16 16)" d="M-3 -7H3V-3H-3Z M-6 -1H6V3H-6Z M-9 5H9V8H-9Z"/>
+    <path id="gate" transform="translate(112 48)" d="M-9 -7H-6V-4H-2V-7H2V-4H6V-7H9V8H3V3A3 3 0 0 0 -3 3V8H-9Z"/>
+    <path id="eye" transform="translate(80 80)" d="M-10 0Q0 -12 10 0Q0 12 -10 0Z M4 0A4 4 0 1 0 -4 0A4 4 0 1 0 4 0Z M2 0A2 2 0 1 0 -2 0A2 2 0 1 0 2 0Z"/>
+    <path id="stamp" transform="translate(112 80)" d="M-3 -9H3V-2L8 2V6H-8V2L-3 -2Z"/>
+    <path id="letter" transform="translate(16 112)" d="M-10 -6L0 1 10 -6Z M-10 -3L0 4 10 -3V7H-10Z"/>
+    <path id="life" transform="translate(48 112)" d="M0 9V1Q-10 2 -10 -7Q-2 -7 0 -1Q2 -9 10 -9Q11 0 2 2V9Z"/>
+  </g>
+</svg>

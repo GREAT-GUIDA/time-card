@@ -1,0 +1,40 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="TimeCard"
+run/main_scene="res://main_menu.tscn"
+config/features=PackedStringArray("4.5", "Mobile")
+boot_splash/bg_color=Color(0.960784, 0.952941, 0.913725, 1)
+boot_splash/image="res://letter_splash.png"
+config/icon="res://icon.svg"
+config/windows_native_icon="res://icon.ico"
+
+[autoload]
+
+SoundDesk="*res://sound_desk.gd"
+
+[display]
+
+window/size/viewport_width=1120
+window/size/viewport_height=700
+window/stretch/mode="canvas_items"
+window/size/window_width_override.windows=1
+window/size/window_height_override.windows=1
+window/size/borderless.windows=true
+
+[dotnet]
+
+project/assembly_name="TimeCard"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"

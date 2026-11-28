@@ -1,0 +1,116 @@
+Godot Engine v4.7.2.stable.steam.ed1daf0bf - https://godotengine.org
+
+PASS: Title screen is silent
+PASS: Every run starts with track 5
+PASS: Shop preserves the song instead of restarting
+PASS: Shop ducks music by 5 dB
+PASS: Round 10 preview shop does not start boss music
+PASS: Leaving the shop for boss play crossfades into track 2
+PASS: Boss fade releases the previous voice
+PASS: Consecutive boss rounds keep the same song
+PASS: Pause fades to silence then freezes playback
+PASS: Paused playback position is retained
+PASS: Resume fades in the existing boss voice
+PASS: Final second gently ducks music without switching tracks
+PASS: Gaining time restores music level
+PASS: M mutes smoothly without restarting playback
+PASS: M restores the playing song
+PASS: Boss track loops with an overlapping fade
+PASS: Boss completion returns to a different normal track
+PASS: Normal playback continues through the freshly shuffled bag
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: No adjacent repeats in shuffled playlist
+PASS: Each shuffled bag includes all three normal tracks
+PASS: Death fades out and stops all voices
+PASS: Restart begins with track 5 again
+PASS: Rapid pause, death and restart leave one audible track 5
+PASS: Final stage buildup keeps normal music
+PASS: Final boss entrance crossfades into track 4 via game integration
+PASS: Final boss phase changes preserve track 4 playback
+PASS: Final boss phase changes preserve track 4 playback
+PASS: Final boss phase changes preserve track 4 playback
+PASS: Final boss phase changes preserve track 4 playback
+PASS: Final boss music pauses normally
+PASS: Final boss resumes track 4 at its previous position
+PASS: Final boss track loops into track 4 rather than track 2
+PASS: Final boss defeat animation retains its music
+PASS: Final ending fades out and stops track 4
+PASS: Restart after final boss opens with track 5
+MUSIC TEST FAILURES: 0
